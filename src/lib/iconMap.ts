@@ -1,0 +1,57 @@
+import {
+  Baby,
+  BadgeDollarSign,
+  Banknote,
+  Briefcase,
+  Car,
+  Coffee,
+  Gift,
+  GraduationCap,
+  HeartPulse,
+  Home,
+  Landmark,
+  PiggyBank,
+  Plane,
+  Shield,
+  ShoppingBag,
+  ShoppingBasket,
+  Smartphone,
+  Tag,
+  TrendingUp,
+  UtensilsCrossed,
+  Wallet,
+  Wifi,
+  Zap,
+  type LucideIcon,
+} from 'lucide-react';
+
+export const ICON_MAP: Record<string, LucideIcon> = {
+  Baby,
+  BadgeDollarSign,
+  Banknote,
+  Briefcase,
+  Car,
+  Coffee,
+  Gift,
+  GraduationCap,
+  HeartPulse,
+  Home,
+  Landmark,
+  PiggyBank,
+  Plane,
+  Shield,
+  ShoppingBag,
+  ShoppingBasket,
+  Smartphone,
+  Tag,
+  TrendingUp,
+  UtensilsCrossed,
+  Wallet,
+  Wifi,
+  Zap,
+};
+
+export function getIconComponent(name?: string): LucideIcon {
+  if (!name) return Wallet;
+  return ICON_MAP[name] ?? Wallet;
+}
