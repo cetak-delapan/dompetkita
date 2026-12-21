@@ -77,7 +77,7 @@ export function AuthPage() {
       <header className="flex items-center justify-between px-5 py-4 sm:px-8">
         <div className="flex items-center gap-2.5">
           <BrandMark size={30} />
-          <span className="text-base font-extrabold tracking-tight">DompetKita</span>
+          <span className="text-base font-extrabold tracking-tight">DompetKami</span>
         </div>
         <button
           type="button"
@@ -250,7 +250,7 @@ export function AuthPage() {
                     disabled={busy}
                     className="h-11 w-full rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-teal-800 disabled:opacity-60"
                   >
-                    {busy ? 'Memproses...' : mode === 'login' ? 'Masuk ke DompetKita' : 'Buat Akun Baru'}
+                    {busy ? 'Memproses...' : mode === 'login' ? 'Masuk ke ' : 'Buat Akun Baru'}
                   </button>
                 </form>
 

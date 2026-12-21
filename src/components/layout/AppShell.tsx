@@ -199,7 +199,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             <BrandMark size={28} />
             <div className="min-w-0">
               <p className="truncate text-sm font-extrabold leading-tight text-[var(--text-primary)]">
-                DompetKita
+                DompetKami
               </p>
               <p className="truncate text-[11px] leading-tight text-[var(--text-secondary)]">
                 {family?.name ?? 'Keluarga'}

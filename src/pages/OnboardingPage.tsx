@@ -80,7 +80,7 @@ export function OnboardingPage() {
       <header className="mx-auto flex w-full max-w-md items-center justify-between">
         <div className="flex items-center gap-2">
           <BrandMark size={28} />
-          <span className="text-base font-extrabold">DompetKita</span>
+          <span className="text-base font-extrabold">DompetKami</span>
         </div>
         <button
           type="button"

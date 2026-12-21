@@ -52,7 +52,7 @@ export function exportTransactionsCSV(params: {
   const link = document.createElement('a');
   const safePeriod = params.periodLabel.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   link.href = url;
-  link.download = `dompetkita-${params.familyName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${safePeriod}.csv`;
+  link.download = `dompetkami-${params.familyName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${safePeriod}.csv`;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
@@ -78,7 +78,7 @@ export function exportTransactionsPDF(params: {
 
   doc.setTextColor(255, 255, 255);
   doc.setFontSize(18);
-  doc.text('DompetKita', 40, 34);
+  doc.text('DompetKami', 40, 34);
   doc.setFontSize(11);
   doc.text(`Laporan Keuangan: ${params.familyName}`, 40, 52);
   doc.text(`Periode: ${params.periodLabel}`, 40, 67);
@@ -115,5 +115,5 @@ export function exportTransactionsPDF(params: {
   });
 
   const safePeriod = params.periodLabel.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  doc.save(`dompetkita-laporan-${safePeriod}.pdf`);
+  doc.save(`dompetkami-laporan-${safePeriod}.pdf`);
 }

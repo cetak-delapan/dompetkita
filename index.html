@@ -23,7 +23,7 @@
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('dompetkita-theme');
+          var saved = localStorage.getItem('dompetkami-theme');
           var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
           if (saved === 'dark' || ((!saved || saved === 'system') && prefersDark)) {
             document.documentElement.classList.add('dark');

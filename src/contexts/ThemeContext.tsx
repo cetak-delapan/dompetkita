@@ -12,8 +12,8 @@ interface ThemeContextValue {
 
 const ThemeContext = createContext<ThemeContextValue | null>(null);
 
-const THEME_KEY = 'dompetkita-theme';
-const HIDE_KEY = 'dompetkita-hide-balance';
+const THEME_KEY = 'dompetkami-theme';
+const HIDE_KEY = 'dompetkami-hide-balance';
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [mode, setModeState] = useState<ThemeMode>(() => {

@@ -1,4 +1,4 @@
-# DompetKita
+# DompetKami
 
 Progressive Web App (PWA) pencatat keuangan keluarga yang ramah mobile, mendukung mode offline, multi-anggota dengan kode undangan, sinkron saldo otomatis antar dompet (Cash, Bank, E-Wallet, Tabungan), laporan harian/mingguan/bulanan, export CSV & PDF, anggaran, tagihan rutin, target tabungan, serta hutang/piutang.
 
@@ -27,7 +27,7 @@ Progressive Web App (PWA) pencatat keuangan keluarga yang ramah mobile, mendukun
 ## Panduan Setup Firebase (Spark Plan Gratis)
 
 1. Buka [Firebase Console](https://console.firebase.google.com/) lalu klik **Add project**.
-2. Daftarkan aplikasi Web (`</>`), beri nama `dompetkita`, lalu salin objek `firebaseConfig` ke file `.env`:
+2. Daftarkan aplikasi Web (`</>`), beri nama `dompetkami`, lalu salin objek `firebaseConfig` ke file `.env`:
    - `VITE_FIREBASE_API_KEY`
    - `VITE_FIREBASE_AUTH_DOMAIN`
    - `VITE_FIREBASE_PROJECT_ID`
@@ -46,15 +46,15 @@ Progressive Web App (PWA) pencatat keuangan keluarga yang ramah mobile, mendukun
    ```bash
    git init
    git add .
-   git commit -m "Initial commit DompetKita PWA"
+   git commit -m "Initial commit DompetKami PWA"
    git branch -M main
-   git remote add origin https://github.com/USERNAME/dompetkita.git
+   git remote add origin https://github.com/USERNAME/dompetkami.git
    git push -u origin main
    ```
-2. Buka [Vercel](https://vercel.com/), klik **Add New > Project**, lalu import repo `dompetkita`.
+2. Buka [Vercel](https://vercel.com/), klik **Add New > Project**, lalu import repo `dompetkami`.
 3. Di bagian **Environment Variables**, tambahkan semua variabel `VITE_FIREBASE_*` seperti di file `.env`.
 4. Klik **Deploy**. File `vercel.json` sudah menyiapkan rewrite SPA dan header PWA.
-5. Setelah mendapatkan URL Vercel (misal `https://dompetkita.vercel.app`), tambahkan domain tersebut ke **Firebase Console > Authentication > Settings > Authorized domains** agar login Google berfungsi di production.
+5. Setelah mendapatkan URL Vercel (misal `https://dompetkami.vercel.app`), tambahkan domain tersebut ke **Firebase Console > Authentication > Settings > Authorized domains** agar login Google berfungsi di production.
 
 ## Catatan Penggunaan Bersama Keluarga
 

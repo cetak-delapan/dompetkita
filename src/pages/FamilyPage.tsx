@@ -44,8 +44,8 @@ export function FamilyPage() {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `Gabung ke ${family.name} di DompetKita`,
-          text: `Ayo kelola keuangan keluarga bersama di DompetKita. Gunakan kode undangan: ${family.inviteCode}`,
+          title: `Gabung ke ${family.name} di DompetKami`,
+          text: `Ayo kelola keuangan keluarga bersama di DompetKami. Gunakan kode undangan: ${family.inviteCode}`,
           url: inviteLink,
         });
       } catch {

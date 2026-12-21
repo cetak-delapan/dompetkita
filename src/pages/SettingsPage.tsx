@@ -52,7 +52,7 @@ export function SettingsPage() {
     await installPrompt.prompt();
     const { outcome } = await installPrompt.userChoice;
     if (outcome === 'accepted') {
-      showToast('DompetKita dipasang di perangkat.', 'success');
+      showToast('DompetKami dipasang di perangkat.', 'success');
       setInstallPrompt(null);
     }
   };
@@ -163,7 +163,7 @@ export function SettingsPage() {
             <h2 className="text-sm font-bold">Pasang di Layar Utama (PWA)</h2>
             <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
               {installPrompt
-                ? 'DompetKita siap dipasang seperti aplikasi native di perangkat ini.'
+                ? 'DompetKami siap dipasang seperti aplikasi native di perangkat ini.'
                 : 'Di Chrome Android buka menu titik tiga lalu pilih Tambahkan ke layar utama. Di Safari iOS tekan Bagikan lalu Add to Home Screen.'}
             </p>
           </div>

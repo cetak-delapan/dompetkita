@@ -11,8 +11,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
-        name: 'DompetKita - Keuangan Keluarga',
-        short_name: 'DompetKita',
+        name: 'DompetKami - Keuangan Keluarga',
+        short_name: 'DompetKami',
         description: 'Aplikasi pencatat keuangan, tabungan, anggaran, dan laporan keluarga yang sinkron dan ramah mobile.',
         theme_color: '#0f766e',
         background_color: '#f8fafc',
