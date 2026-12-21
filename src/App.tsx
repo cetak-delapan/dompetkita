@@ -26,7 +26,7 @@ function AppRoutes() {
   if (loading) {
     return (
       <div className="flex min-h-dvh items-center justify-center bg-[var(--surface-page)]">
-        <LoadingState label="Menyiapkan DompetKita..." />
+        <LoadingState label="Menyiapkan DompetKami..." />
       </div>
     );
   }
